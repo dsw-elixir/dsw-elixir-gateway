@@ -1,4 +1,4 @@
-FROM datastewardshipwizard/engine-gateway:1.1.0
+FROM datastewardshipwizard/wizard-gateway:1.2.0
 
 RUN apk add --no-cache git && mkdir -p /app/config
 
