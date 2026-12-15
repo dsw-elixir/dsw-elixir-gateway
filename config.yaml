@@ -1,6 +1,6 @@
 gateway:
   title: DSW Cloud for ELIXIR Gateway
-  version: 5.0.2
+  version: 5.1.0
   root_path: /gateway
   info:
     enabled: false
