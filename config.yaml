@@ -15,3 +15,6 @@ mounts:
   /plugins/69c7ee30-ac45-4b87-b6d5-b92532440923:
     module: elixir_fer_plugin_service
     factory: create_app
+  /plugins/896a8be2-67c3-4984-8e29-0925f45f5bf2:
+    module: zenodo_plugin_service
+    factory: create_app

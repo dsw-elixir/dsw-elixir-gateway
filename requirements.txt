@@ -5,3 +5,5 @@ madmp-evaluation-plugin-service @ git+https://github.com/fair-wizard/madmp-evalu
 ai-document-plugin-service @ git+https://github.com/ds-wizard/ai-document-plugin.git@27d918114f8a0e0325ce6732c2a75a1f238f77f4#subdirectory=service
 # https://github.com/dsw-elixir/elixir-fer-plugin/releases/tag/v0.3.0
 elixir-fer-plugin-service @ git+https://github.com/dsw-elixir/elixir-fer-plugin.git@31122baa6ad3f6f5432d2a25af0625eda7bb86df#subdirectory=service
+# https://github.com/fair-wizard/zenodo-plugin/releases/tag/v0.1.0
+zenodo-plugin-service @ git+https://github.com/fair-wizard/zenodo-plugin.git@44f45fda04d34f4d21b3fa3d2079a0db1f90d23e#subdirectory=service
